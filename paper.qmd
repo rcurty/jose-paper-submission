@@ -81,7 +81,7 @@ This paper introduces a modular workshop designed to familiarize learners with Q
 
 The [workshop lesson](https://carpentries-incubator.github.io/reproducible-publications-quarto) aligns with open science principles and the pedagogical philosophy of [The Carpentries](https://carpentries.org). Existing Carpentries curricula focus on computational skills in data manipulation, analysis, and visualization, leaving a gap in instruction on publication and reproducible reporting.  
 
-Our module offers practical experience in creating dynamic, reproducible documents using Quarto within realistic project contexts. Learners integrate executable code, narrative text, and citations into cohesive outputs, while also learning structured file organization, naming conventions, scalable directory structures, and strategies for managing project dependencies to ensure reproducibility over time.  
+Our module provides hands-on experience in creating dynamic, reproducible documents with Quarto. Learners integrate executable code, narrative text, and citations into cohesive outputs, while also learning structured file organization, naming conventions, scalable directory structures, and strategies for managing project dependencies to ensure reproducibility over time.   
 
 By the end of the workshop, participants are expected to integrate Quarto into their workflows and apply the core principles of reproducible research effectively in their own projects.  
 
